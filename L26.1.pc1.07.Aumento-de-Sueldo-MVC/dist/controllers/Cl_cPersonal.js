@@ -1,0 +1,24 @@
+import Cl_mPersonal from "../models/Cl_mPersonal.js";
+import vista from "../views/Cl_vPersonal.js";
+export default class Cl_cPersonal {
+    constructor({ callback, }) {
+        this.vista = new vista();
+        this.callback = callback;
+        this.vista.btCancelar.onclick = () => this.btCancelarOnClick();
+        this.vista.btAceptar.onclick = () => this.btAceptarOnClick();
+        this.vista.mostrar();
+    }
+    btCancelarOnClick() {
+        this.callback(null);
+        this.vista.ocultar();
+    }
+    btAceptarOnClick() {
+        this.callback(new Cl_mPersonal({
+            nombre: this.vista.nombre,
+            tipo: this.vista.tipo,
+            gana: this.vista.gana
+        }));
+        this.vista.ocultar();
+    }
+}
+//# sourceMappingURL=Cl_cPersonal.js.map

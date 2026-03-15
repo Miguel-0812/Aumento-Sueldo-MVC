@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aumento Sueldo</title>
+    <link rel="stylesheet" href="/styles.css">
+
+</head>
+<body>
+    <script type="module">
+    import Cl_cEmpresa from "./dist/controllers/Cl_cEmpresa.js"; 
+    new Cl_cEmpresa(); 
+</script>
+    <div id="body">
+
+        <section class="personal" id="personal" hidden>
+            <div>
+                <h5 class="lblTextEstu"  id="personal_lblPersonal">Procesar Personal</h5>
+            </div>
+            
+            <div>
+                <label>Nombre:
+                    <input type="text" class="input" id="estudiante_inNombre" placeholder="Ejm:Juan">
+                </label>
+            </div>
+            <br>
+            <br>
+            <label>Tipo: 
+                <select id="personal_inTipo" class="form-control">
+                  <option value="O">Obrero</option>
+                  <option value="A">Administrativo</option>
+                </select>
+              </label>
+            <br>
+            <br>
+
+            <div>
+                <label>Gana:
+                    <input type="number" class="input" id="personal_inGana" placeholder="100">
+                </label>
+            </div>
+
+            <br>
+
+             
+            <br>
+            <div>
+                <button  class="button" id="estudiante_btAceptar">Aceptar</button>
+                <button class="button-c"  id="estudiante_btCancelar">Cancelar</button>
+            </div>
+        </section>
+
+        <hr>
+
+        <div style="margin-bottom: 20px; text-align: center;" >
+            <button class="button-Estu" id="body_btAgregarPerson">Agregar Personal</button>
+        </div>
+
+        <div class="content">
+        Total registros procesados: <span id="body_lblCantidadPerson" class="fw-bold">0</span>
+      </div>
+
+         <div class="content">
+      Monto del Aumento:<span id="body_lblAumentoPerson">0</span> 
+    </div>
+
+    <div class="content">
+      Total del monto adicional que debe pagar la Empresa:<span id="body_lblAumentoTotal">0</span>
+    </div>
+    
+    </div>
+    
+</body>
+</html>
